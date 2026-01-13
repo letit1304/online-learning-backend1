@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\OnlineLearning.Api.props" />
+</Project>
